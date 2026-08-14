@@ -1,0 +1,15 @@
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\bin\Debug\net10.0\searchTask One.exe
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\bin\Debug\net10.0\searchTask One.deps.json
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\bin\Debug\net10.0\searchTask One.runtimeconfig.json
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\bin\Debug\net10.0\searchTask One.dll
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\bin\Debug\net10.0\searchTask One.pdb
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.GeneratedMSBuildEditorConfig.editorconfig
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.AssemblyInfoInputs.cache
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.AssemblyInfo.cs
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.csproj.CoreCompileInputs.cache
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.dll
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\refint\searchTask One.dll
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.pdb
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTask One.genruntimeconfig.cache
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\ref\searchTask One.dll
+Y:\Eraa Soft\week four\task week four\search task\Search Task\searchTask One\obj\Debug\net10.0\searchTa.11FA3587.Up2Date

@@ -1,0 +1,29 @@
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+Y:\Eraa Soft\week four\task week four\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\Eladawy\Desktop\tasks-_Week-_Four-main\tasks-_Week-_Four-main\task\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
